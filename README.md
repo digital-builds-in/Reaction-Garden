@@ -2,6 +2,8 @@
 
 Class 12 organic chemistry named reactions for CBSE, NEET and JEE revision.
 
+**Live site:** https://digital-builds-in.github.io/Reaction-Garden/
+
 ![Reaction Garden home screen](screenshot.png)
 
 ## What's inside
