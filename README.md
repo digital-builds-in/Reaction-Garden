@@ -15,6 +15,11 @@ Class 12 organic chemistry named reactions for CBSE, NEET and JEE revision.
 
 > Exam preparation material, not a lab manual.
 
+## Accuracy, privacy and limitations
+
+- The reactions are written for Class 12 revision. They are not yet referenced line by line, so check exam-critical points against your NCERT textbook.
+- Progress is stored only in your browser. Nothing is sent anywhere.
+
 ## Run locally
 
 ```bash
@@ -22,3 +27,9 @@ python3 -m http.server 8080
 ```
 
 Then open <http://localhost:8080>. No build step.
+
+## Tests
+
+```bash
+node --test tests/*.test.mjs
+```

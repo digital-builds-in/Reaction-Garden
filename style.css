@@ -256,3 +256,5 @@ dialog{margin:auto;width:min(calc(100vw - 2*var(--s3)),620px);max-height:min(92d
 .tr .lab span:first-child{font-weight:600;font-size:.98rem}
 .tr .lab span:last-child{color:var(--mut);font-size:.88rem}
 .db h4{margin-top:var(--s2)}
+/* hold the space while the script fills these, so the page does not jump */
+.cols:empty{min-height:100vh}#catc:empty{min-height:152px}#stc:empty{min-height:96px}
