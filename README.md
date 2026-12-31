@@ -33,3 +33,7 @@ Then open <http://localhost:8080>. No build step.
 ```bash
 node --test tests/*.test.mjs
 ```
+
+## Licence
+
+Licensed under the [MIT License](LICENSE).
